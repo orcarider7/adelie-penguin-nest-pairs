@@ -2,7 +2,11 @@
 
 In the Palmer Archipelago sample, the male weighed more at 62 of 65 eligible Adélie nest visits, the female weighed more at two, and one pair tied. The median difference was 650 g. Every island and season combination had a positive average within-pair difference.
 
-Gorman, Williams and Fraser reported that males averaged larger body measurements. They captured both adults at nests found at the one-egg stage and excluded nests without observed clutch completion from their analyses. This note asks a narrower question about two adults sharing a nest, examines the consistency across the sampled islands and seasons, and tests sensitivity to missing observations and weighing error. It uses the original observations. Independent biological replication would require a new sample. [Original study, methods and results](https://doi.org/10.1371/journal.pone.0090081)
+## Study question
+
+Body mass is sexually dimorphic in the study population, but a difference between sex-specific means gives no count of how often the heavier bird is male within a nest pair. Using the pair as the unit of analysis holds the observed nest, island and season conditions in common. It answers how consistent the direction of the mass difference was across the captured pairs and how much the difference varied between pairs.
+
+Gorman, Williams and Fraser compared body size by sex and examined ecological variation among three *Pygoscelis* species. They captured both adults at nests found at the one-egg stage and excluded nests without observed clutch completion from their analyses. This reanalysis uses the Adélie records from that study to estimate the within-nest differences and assess their sensitivity to incomplete pair data and the reported scale specifications. Its estimates describe the sampled breeding visits. A population-level replication would require additional observations with a defined sampling design. [Gorman et al., original field study](https://doi.org/10.1371/journal.pone.0090081) · [Horst, Hill and Gorman, description of the released dataset](https://journal.r-project.org/articles/RJ-2022-020/)
 
 ## Pairing the records
 
