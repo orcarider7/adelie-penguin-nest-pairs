@@ -56,6 +56,18 @@ def analyze(data):
 
     primary = [d for stratum in strata.values() for d in stratum]
     assert (len(nests), complete_count, len(primary), len(all_diffs)) == (76, 69, 65, 72)
+    summaries = [(sum(d > 0 for d in ds), ds.count(0), sum(d < 0 for d in ds))
+                 for ds in (primary, all_diffs)]
+    expected_cells = {("PAL0708", "Biscoe"): (4, 175), ("PAL0708", "Dream"): (8, 853),
+                      ("PAL0708", "Torgersen"): (6, 563), ("PAL0809", "Biscoe"): (9, 767),
+                      ("PAL0809", "Dream"): (8, 688), ("PAL0809", "Torgersen"): (7, 571),
+                      ("PAL0910", "Biscoe"): (8, 822), ("PAL0910", "Dream"): (9, 558),
+                      ("PAL0910", "Torgersen"): (6, 700)}
+    cells = {key: (len(ds), int(mean(ds) + 0.5)) for key, ds in strata.items()}
+    if (summaries != [(62, 1, 2), (69, 1, 2)] or median(primary) != 650
+            or round(mean(primary)) != 663 or sum(d > 100 for d in primary) != 61
+            or cells != expected_cells):
+        raise ValueError("Reported pair statistics differ from reconstructed values")
     print(f"{len(nests)} nest-seasons; {complete_count} recorded completed clutches")
     for label, ds in [("Completed clutches", primary), ("All eligible pairs", all_diffs)]:
         print(f"{label}: n={len(ds)}, heavier={sum(d > 0 for d in ds)},"
